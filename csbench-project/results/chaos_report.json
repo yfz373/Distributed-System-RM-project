@@ -1,0 +1,24 @@
+{
+ "jobs": 200,
+ "baseline_seconds": 12.0,
+ "chaos_seconds": 37.3,
+ "slowdown": 3.1,
+ "kills": {
+  "worker": 13,
+  "coordinator": 1
+ },
+ "baseline_counters": {},
+ "chaos_counters": {
+  "retries": 63,
+  "lease_expirations": 11,
+  "duplicate_completions": 2
+ },
+ "result_rows_chaos": 200,
+ "distinct_jobs_with_result": 200,
+ "job_states_chaos": {
+  "done": 200
+ },
+ "lost_jobs": 0,
+ "outcome_mismatches_vs_baseline": 0,
+ "PASS": true
+}

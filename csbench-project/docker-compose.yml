@@ -1,0 +1,12 @@
+# UNTESTED in the authoring environment. Scale workers with:  docker compose up --scale worker=8
+services:
+  coordinator:
+    build: .
+    command: python -m csbench.coordinator --db /data/run.db --models ${MODELS:-mock:medium} --host 0.0.0.0 --port 8765 --token ${CSB_TOKEN:-change-me} --exit-when-done
+    volumes: ["./results:/data"]
+    ports: ["8765:8765"]
+  worker:
+    build: .
+    command: python -m csbench.worker --coordinator http://coordinator:8765 --token ${CSB_TOKEN:-change-me} --exit-when-done
+    environment: [ANTHROPIC_API_KEY, OPENAI_API_KEY]
+    depends_on: [coordinator]

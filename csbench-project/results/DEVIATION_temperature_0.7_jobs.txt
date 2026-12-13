@@ -1,0 +1,12 @@
+compat:gemma-4-26b-a4b-it|cs_so_norm|T005
+compat:gemma-4-26b-a4b-it|cs_so_norm|T007
+compat:gemma-4-26b-a4b-it|cs_so_norm|T017
+compat:gemma-4-26b-a4b-it|cs_id_norm|T018
+compat:gemma-4-26b-a4b-it|cs_so_norm|T018
+compat:gemma-4-26b-a4b-it|cs_id_norm|T033
+compat:gemma-4-26b-a4b-it|cs_so_norm|T065
+compat:gemma-4-26b-a4b-it|cs_id_norm|T020
+compat:gemma-4-26b-a4b-it|cs_so_norm|T024
+compat:gemma-4-26b-a4b-it|cs_so_norm|T051
+compat:gemma-4-26b-a4b-it|cs_so_norm|T073
+compat:gemma-4-26b-a4b-it|cs_so_norm|T009

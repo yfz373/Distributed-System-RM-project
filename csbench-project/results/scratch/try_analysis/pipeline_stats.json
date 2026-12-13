@@ -1,0 +1,9 @@
+{
+ "jobs_done": 50,
+ "dead_letters": 0,
+ "mean_llm_ms": 78.99154663085938,
+ "mean_total_ms": 100.60574054718018,
+ "tokens_in": 6466,
+ "tokens_out": 1694,
+ "counters": {}
+}

@@ -1,0 +1,6 @@
+variant,logic_error,no_code,pass,requirement_violation
+cs_id,0.01,0.005,0.97,0.015
+cs_id_norm,0.015,0.005,0.975,0.005
+cs_so,0.005,0.005,0.985,0.005
+cs_so_norm,0.0,0.01,0.99,0.0
+en,0.005,0.005,0.99,0.0

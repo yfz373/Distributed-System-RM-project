@@ -1,0 +1,13 @@
+{
+ "jobs_done": 1000,
+ "dead_letters": 0,
+ "mean_llm_ms": 20511.159220695496,
+ "mean_total_ms": 20534.987972021103,
+ "tokens_in": 121202,
+ "tokens_out": 54450,
+ "counters": {
+  "retries": 2526,
+  "dead_letters": 281,
+  "lease_expirations": 1
+ }
+}

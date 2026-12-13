@@ -1,0 +1,19 @@
+{
+ "tasks": 100,
+ "per_category": {
+  "NEG": 25,
+  "COND": 25,
+  "NUM": 25,
+  "PLAIN": 25
+ },
+ "base_prompts": 300,
+ "normalised_conditions_per_task": 2,
+ "total_conditions_per_model": 500,
+ "mean_foreign_ratio": {
+  "en": 0.0,
+  "cs_id": 0.727,
+  "cs_so": 0.781
+ },
+ "tests_total": 344,
+ "critical_tests_total": 176
+}
